@@ -1,0 +1,14 @@
+{
+  "VehicleSpawner": {
+    "DisabledVehicles": [],
+    "CommandName": "vs"
+  },
+  "Police Service": {
+    "Roads Policing Unit": {
+      "SASM340": "2021 BMW 5 Series Unmarked",
+    },
+    "Station Vans": {
+      "YX23FAL": "2023 Ford Transit",
+    },
+  },
+}
